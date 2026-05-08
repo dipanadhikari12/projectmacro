@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "macrohotbar",
+  "version": "${version}",
+  "name": "Macro Hotbar",
+  "description": "A sophisticated macro hotbar mod with configurable keybinds and a polished GUI.",
+  "authors": [
+    "DarkBlade_XDD"
+  ],
+  "contact": {
+    "sources": "https://github.com/DarkBlade_XDD/macro-hotbar"
+  },
+  "license": "MIT",
+  "icon": "assets/macrohotbar/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.darkblade.macrohotbar.client.MacroHotbarClient"
+    ]
+  },
+  "mixins": [
+    "macrohotbar.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "credits": "Developed entirely by DarkBlade_XDD. All rights reserved. Do not redistribute without credit."
+}
